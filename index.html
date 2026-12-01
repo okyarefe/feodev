@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Efe Okyar — Full Stack Web Developer</title>
+  <meta name="description" content="Portfolio of Efe Okyar, Full Stack Web Developer.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <header class="site-header">
+      <div>
+        <h1 class="name">Efe Okyar</h1>
+        <p class="role">Full Stack Web Developer</p>
+      </div>
+      <nav class="socials" aria-label="Contact links">
+        <a href="mailto:feokyar@gmail.com" aria-label="Email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+        </a>
+        <a href="https://github.com/okyarefe" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/fethi-efe-okyar/" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+      </nav>
+    </header>
+
+    <hr class="divider">
+
+    <section id="about" class="about" aria-labelledby="about-label">
+      <h2 id="about-label" class="eyebrow">About</h2>
+      <p>I'm a full-stack developer who likes owning a product end to end: designing the interface, building the backend and getting it live. I care about clean code, good user experience and building things that solve real problems. My go-to stack is TypeScript, React, Next.js, Node.js, Python with FastAPI, Supabase and Firebase, and I enjoy working with AI integrations and cloud tools.</p>
+    </section>
+
+    <section id="projects" aria-labelledby="projects-label">
+      <h2 id="projects-label" class="eyebrow">Projects</h2>
+
+      <div class="projects">
+        <article class="project">
+          <img src="images/twotales-linkedin.png" alt="TwoTales landing page showing a bilingual English–Spanish story card">
+          <div class="project-body">
+            <div class="project-head">
+              <h3>TwoTales</h3>
+              <a class="project-link" href="https://www.twotalesai.com/" target="_blank" rel="noopener">
+                Try the app
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+            </div>
+            <p>An AI-powered language learning app that turns a user prompt into a bilingual story and a short quiz to test comprehension. Combines translation, natural-sounding text-to-speech, and quick quizzes so learners can read, listen, and practice.</p>
+            <ul class="tags">
+              <li>TypeScript</li><li>Next.js</li><li>Supabase</li><li>OpenAI</li><li>GCP</li><li>Tailwind CSS</li><li>Redis</li><li>S3</li>
+            </ul>
+          </div>
+        </article>
+
+        <div class="project-sep" aria-hidden="true"><span></span></div>
+
+        <article class="project">
+          <img src="images/ConstructionApp.png" alt="Construction Work Report System dashboard" loading="lazy">
+          <div class="project-body">
+            <h3>Construction Work Report System</h3>
+            <p>A freelance full-stack application built for a construction company to digitalize their field reporting workflow. Supports multi-role access for supervisors, managers, and technicians to submit work reports under projects, track material usage, technician hours, and generate detailed project and material usage reports filtered by date and project.</p>
+            <!-- TODO: add tech stack tags, e.g. <ul class="tags"><li>...</li></ul> -->
+          </div>
+        </article>
+
+        <div class="project-sep" aria-hidden="true"><span></span></div>
+
+        <article class="project">
+          <img src="images/MovieApp.png" alt="Movie Review Platform browse page" loading="lazy">
+          <div class="project-body">
+            <h3>Movie Review Platform</h3>
+            <p>A full-stack app for browsing movies, leaving reviews, and interacting with users.</p>
+            <ul class="tags">
+              <li>Express</li><li>React</li><li>TypeScript</li><li>Supabase</li><li>Drizzle</li><li>Tanstack Query</li><li>JWT</li>
+            </ul>
+          </div>
+        </article>
+
+        <div class="project-sep" aria-hidden="true"><span></span></div>
+
+        <article class="project">
+          <img src="images/LoQGame.png" alt="Louder or Quieter browser game screen" loading="lazy">
+          <div class="project-body">
+            <h3>Louder or Quieter</h3>
+            <p>An interactive, fast-paced browser game developed for an audio engineering company for their tech events.</p>
+            <ul class="tags">
+              <li>HTML</li><li>CSS</li><li>JavaScript</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <p>&copy; <span id="year"></span> Efe Okyar</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
